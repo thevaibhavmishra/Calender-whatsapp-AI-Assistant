@@ -1,0 +1,10 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+msal==1.26.0
+requests==2.31.0
+google-generativeai==0.3.2
+python-dotenv==1.0.0
+python-multipart==0.0.9
+twilio==8.11.0
+python-dateutil==2.8.2
+pytz==2023.3
